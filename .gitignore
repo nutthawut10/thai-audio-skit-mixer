@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Audio & Media Assets (exclude large binaries)
+*.mp3
+*.m4a
+*.wav
+*.flac
+*.ogg
+*.aac
+output/
+assets/
+
+# Environment & OS
+.env
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
